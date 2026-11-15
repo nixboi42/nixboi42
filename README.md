@@ -4,6 +4,7 @@ Linux enthusiast building native apps, embedded systems, and tools for everyday 
 
 ## Selected projects
 
+- [horizon-ios](https://github.com/nixboi42/horizon-ios) — Unofficial native iOS port of Horizon, the Minecraft: Java Edition Rust rewrite. Currently in alpha.
 - [Archivist](https://github.com/nixboi42/archivist) — A native macOS archive manager with archive browsing, secure extraction, and Finder integration. Under development.
 - [SideHustle](https://github.com/nixboi42/SideHustle) — Experimental Sidecar support for older iPads.
 - [Hypermach HYİ](https://github.com/nixboi42/hypermachHYI) & [LoRa firmware](https://github.com/nixboi42/hypermachLoRa) — An Android ground station and Raspberry Pi Pico firmware for rocket telemetry.
