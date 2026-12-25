@@ -4,6 +4,7 @@ Linux enthusiast building native apps, embedded systems, and tools for everyday 
 
 ## Selected projects
 
+- [tb-x505l](https://github.com/nixboi42/tb-x505l) — Near-mainline Linux for the Lenovo Tab M10 HD (TB-X505L), with display, GPU, video decoding, and battery support.
 - [horizon-ios](https://github.com/nixboi42/horizon-ios) — Unofficial native iOS port of Horizon, the Minecraft: Java Edition Rust rewrite. Currently in alpha.
 - [Archivist](https://github.com/nixboi42/archivist) — A native macOS archive manager with archive browsing, secure extraction, and Finder integration. Under development.
 - [SideHustle](https://github.com/nixboi42/SideHustle) — Experimental Sidecar support for older iPads.
